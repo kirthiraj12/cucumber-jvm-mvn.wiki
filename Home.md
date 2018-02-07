@@ -17,4 +17,15 @@ java version "1.8.0_101"
 Java(TM) SE Runtime Environment (build 1.8.0_101-b13)
 Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)
 
-Step2: download maven
+Step2: download maven binary zip from here http://maven.apache.org/download.cgi
+
+step 3: create a empty git hub project and open it in git desktop
+
+step 4: install IntelliJ and import the project, add maven while import and JDK and complete
+
+Step 5: go to preferences, plugin and search for cucumber for java and install 
+
+restart IntelliJ 
+
+
+
