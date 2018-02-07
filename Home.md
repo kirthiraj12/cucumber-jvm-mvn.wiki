@@ -1,0 +1,20 @@
+Welcome to the cucumber-jvm-mvn wiki!
+
+
+
+http://www.seleniumframework.com/cucumber-jvm-3/cucumber-jvm-and-selenium/
+
+
+Java world is too big and there are so many solutions, libraries and Test Automation solutions. Anyways, to whittle it down to our discussion on the web automation side, some of the tools that work well hand in hand with a Java based solution are Selenium, TestNG, Apache POI, jax and jars that can be plugged in any time.
+
+Hence cucumber was NOT that popular in Java world. But does that mean we did not have a way to execute Java via cucumber at all . Nopes ! We already talked about it extensively how Java and Ruby worlds can co-exist and how we can use Java libraries with our Ruby code.
+
+
+step 1: check the java version 
+
+25007-mbpr:~ karlin.kappala$ java -version
+java version "1.8.0_101"
+Java(TM) SE Runtime Environment (build 1.8.0_101-b13)
+Java HotSpot(TM) 64-Bit Server VM (build 25.101-b13, mixed mode)
+
+Step2: download maven
