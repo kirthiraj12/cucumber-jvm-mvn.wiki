@@ -27,5 +27,22 @@ Step 5: go to preferences, plugin and search for cucumber for java and install
 
 restart IntelliJ 
 
+Step 6: add the following decencies to get started 
+
+   <dependencies>
+    <dependency>
+        <groupId>info.cukes</groupId>
+        <artifactId>cucumber-java</artifactId>
+        <version>1.2.4</version>
+        <scope>test</scope>
+    </dependency>
+    <dependency>
+        <groupId>info.cukes</groupId>
+        <artifactId>cucumber-junit</artifactId>
+        <version>1.2.4</version>
+    </dependency>
+    </dependencies>
+
+once added click on auto add that will add the libraries 
 
 
